@@ -18,7 +18,7 @@ I study AI Design and Practice and Human & Organizational Development at **Vande
 <table>
 <tr>
 <td width="50%" valign="top">
-<p><a href="https://ashleyclay.vercel.app/#day"><img src="myeats.png" alt="The myEats opening screen, with a giant sesame bun glowing in a night sky" width="100%"></a></p>
+<p><a href="https://ashleyclay.vercel.app/#day"><img src="myeats-app.png" alt="The myEats opening screen, with a giant sesame bun glowing in a night sky" width="100%"></a></p>
 <p><strong><a href="https://ashleyclay.vercel.app/#day">myEats</a></strong><br>Turns your dining hall's menu into plates you'll want to eat.</p>
 </td>
 <td width="50%" valign="top">
