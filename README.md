@@ -18,23 +18,12 @@ I study AI Design and Practice and Human & Organizational Development at **Vande
 <table>
 <tr>
 <td width="50%" valign="top">
-<p><a href="https://ashleyclay.vercel.app/#day"><img src="myeats.png" alt="A phone showing two myEats notifications about planned meals" width="100%"></a></p>
-<p><strong><a href="https://ashleyclay.vercel.app/#day">myEats</a></strong><br>Reads Vanderbilt's dining menus, plans my meals and sends the plan to my phone.</p>
+<p><a href="https://ashleyclay.vercel.app/#day"><img src="myeats.png" alt="The myEats opening screen, with a giant sesame bun glowing in a night sky" width="100%"></a></p>
+<p><strong><a href="https://ashleyclay.vercel.app/#day">myEats</a></strong><br>Turns your dining hall's menu into plates you'll want to eat.</p>
 </td>
-<td width="50%" valign="top">
-<p><a href="https://ashleyclay.vercel.app/#maddie"><img src="maddie.png" alt="Maddie, a blue cartoon character, waving and saying hello" width="100%"></a></p>
-<p><strong><a href="https://ashleyclay.vercel.app/#maddie">Maddie</a></strong><br>My own AI assistant. She talks, answers questions and runs my room dashboard.</p>
-</td>
-</tr>
-<tr></tr>
-<tr>
 <td width="50%" valign="top">
 <p><a href="https://ashleyclay.vercel.app/#brenda"><img src="brenda.png" alt="Brenda, a cartoon girl in a purple hoodie, at the doctor's office" width="100%"></a></p>
 <p><strong><a href="https://ashleyclay.vercel.app/#brenda">Brenda's Big Questions</a></strong><br>A cartoon that helps kids understand cancer care. In draft, with expert review next.</p>
-</td>
-<td width="50%" valign="top">
-<p><a href="https://ashleyclay.vercel.app/#design"><img src="sn2.png" alt="A chemistry lesson showing a reaction with curved arrows and a play button" width="100%"></a></p>
-<p><strong><a href="https://ashleyclay.vercel.app/#design">SN2, step by step</a></strong><br>A chemistry lesson that stops and asks you to guess what happens next.</p>
 </td>
 </tr>
 </table>
